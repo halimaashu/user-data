@@ -1,0 +1,36 @@
+.sign{
+    padding: 10px 20px;
+
+  justify-content: center;  
+  align-items: center;     
+           
+  background-color: #e3f9ff;;
+}
+.sign input{
+    box-shadow: 2px 2px ;
+    margin: 5px;
+
+}
+.sign label{
+    color: violet;
+    font-weight: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+}
+.conatiner{
+    display: flex;
+    margin: 20px;
+    align-items: center;
+    justify-content: center;
+}
+.signinButton{
+    font-size: medium;
+    border: 1px solid black;
+    border-radius: 5px;
+    box-shadow: 1.5px 2px;
+    background-color: green;
+    color: #e3f9ff;
+}
+.signinButton:hover{
+    cursor: pointer;
+}
